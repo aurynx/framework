@@ -1,0 +1,10 @@
+{
+  "name": "aurynx/framework",
+  "description": "Aurynx",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Aurynx\\": "src/"
+    }
+  }
+}
